@@ -20,14 +20,21 @@ interface CoinParticle {
 }
 
 function createCoin(width: number, height: number, spawnAbove: boolean): CoinParticle {
-  const depth = 0.48 + Math.random() * 0.52;
-  // Bias coins toward right artwork & outer edges on desktop so headline text remains crystal clear
-  const xBias = Math.random() < 0.7 ? 0.42 + Math.random() * 0.56 : 0.02 + Math.random() * 0.36;
+  const depth = 0.52 + Math.random() * 0.48;
+  const isDesktop = width >= 960;
+  // On desktop, frame coins cleanly around the hero artwork & right margin so headline text stays crisp;
+  // on narrow screens, spawn gently across full width below initial fold or right edge.
+  const xBias = isDesktop ? 0.44 + Math.random() * 0.54 : 0.08 + Math.random() * 0.86;
+  const startY = spawnAbove
+    ? -35 - Math.random() * height * 0.45
+    : isDesktop
+      ? Math.random() * height
+      : height * (0.45 + Math.random() * 0.52);
   return {
     x: xBias * width,
-    y: spawnAbove ? -40 - Math.random() * height * 0.5 : Math.random() * height,
+    y: startY,
     vx: (Math.random() - 0.5) * 14,
-    vy: (48 + Math.random() * 44) * depth,
+    vy: (52 + Math.random() * 44) * depth,
     radius: (13 + Math.random() * 11) * depth,
     thickness: 4.5 * depth,
     pitch: Math.random() * Math.PI * 2,
