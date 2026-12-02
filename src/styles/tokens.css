@@ -1,0 +1,18 @@
+:root {
+  --color-bg-primary: #f8f2ff;
+  --color-lavender-soft: #f2e8fc;
+  --color-lavender-light: #e6d4f7;
+  --color-lavender-primary: #c19be8;
+  --color-purple-medium: #9669c6;
+  --color-purple-deep: #622a83;
+  --color-plum-dark: #30183f;
+  --color-gold-champagne: #d8b66e;
+  --color-gold-light: #f6e6c1;
+  --color-main-text: #30213d;
+  --color-secondary-text: #776d82;
+  --color-white: #ffffff;
+  --color-ivory: #fffdf8;
+  --color-border: #e6d4f7;
+  --radius-card: 1.5rem;
+  --radius-pill: 9999px;
+}

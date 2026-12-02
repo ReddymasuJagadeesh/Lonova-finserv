@@ -1,5 +1,23 @@
 {
   "routes": [
-    { "path": "/", "title": "Lonova Finserv" }
+    { "path": "/", "title": "Lonova Finserv — Home" },
+    { "path": "/loans/personal-loan", "title": "Personal Loans — Lonova Finserv" },
+    { "path": "/loans/business-loan", "title": "Business Loans — Lonova Finserv" },
+    { "path": "/loans/home-loan", "title": "Home Loans — Lonova Finserv" },
+    { "path": "/loans/car-loan", "title": "Car Loans — Lonova Finserv" },
+    { "path": "/loans/education-loan", "title": "Education Loans — Lonova Finserv" },
+    { "path": "/loans/loan-against-property", "title": "Loan Against Property — Lonova Finserv" },
+    { "path": "/compare-loans", "title": "Compare Loans — Lonova Finserv" },
+    { "path": "/emi-calculator", "title": "EMI Calculator — Lonova Finserv" },
+    { "path": "/loan-eligibility", "title": "Loan Eligibility Demo — Lonova Finserv" },
+    { "path": "/how-it-works", "title": "How It Works — Lonova Finserv" },
+    { "path": "/about-us", "title": "About Us — Lonova Finserv" },
+    { "path": "/partners", "title": "Our Partners — Lonova Finserv" },
+    { "path": "/resources", "title": "Financial Resources — Lonova Finserv" },
+    { "path": "/contact", "title": "Contact Us — Lonova Finserv" },
+    { "path": "/faq", "title": "FAQ — Lonova Finserv" },
+    { "path": "/privacy-policy", "title": "Privacy Policy — Lonova Finserv" },
+    { "path": "/terms-and-conditions", "title": "Terms & Conditions — Lonova Finserv" },
+    { "path": "/disclaimer", "title": "Disclaimer — Lonova Finserv" }
   ]
 }
